@@ -1,0 +1,101 @@
+body{
+    font-family: 'Times New Roman', 'Times', 'Serif';
+    
+}
+
+.Heading {
+    text-align: left;
+}
+
+.banner-image-1 {
+    width: 500px;
+    height: 300px;
+    margin-top: px;
+}
+
+.banner-image-2 {
+    width: 500px;
+    height: 300px;
+    margin-left: 50px;
+    margin-top: -300px;
+}
+
+.banner-text {
+    margin-top: -300px;
+    margin-left:55px;
+}
+
+.profile {
+    margin-top: 100px;
+}
+
+.About-pic {
+    width: 150px;
+    height: 150px;
+  
+}
+
+.Education {
+background-image: url("PICTURES/edu.jpeg");
+background-repeat: no-repeat;  
+}
+
+.Interests {
+    background-image: url("PICTURES/int.jpeg");
+    background-size: cover;
+}
+
+.book{
+    width: 300px;
+    height: 300px;
+    margin-left: 700px;
+    margin-top: -200px
+}
+
+.projects-image{
+    width: 200px;
+    height: 200px;
+    margin-left: 1000px;
+    margin-top: -900px
+}
+
+.conn {
+    width: 200px;
+    height: 200px;
+    margin-left: 1000px;
+    margin-top: -900px;
+    margin-bottom: -100px;
+}
+
+.container {
+    background-image: url("PICTURES/top.jpeg");
+    
+    background-repeat: no-repeat
+}
+
+.contact-form {
+    background-color: #97AC82;
+    width: 500px;
+    height: 400px;
+
+}
+
+button {
+    margin-left:350px;
+    font-size: 12px;     
+    padding: 12px 24px; 
+    width: 150px;        
+}
+
+#Name, #Phone {
+    width: 400px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#Message {
+    width: 400px;
+    padding: 10px;
+    border-radius: 4px;
+    resize: none;
+}
